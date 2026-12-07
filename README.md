@@ -7,7 +7,7 @@
 | Student Name | Kiran Kumari |
 | Registration Number | BSE-24F-035 |
 | Semester | 5th |
-| Section | 4A |
+| Section | 5A |
 | Lab Instructor | Hassan Raza |
 | University | Sindh Madressatul Islam University (SMIU) |
 
