@@ -23,6 +23,12 @@ This repository contains my completed lab work for the Software Quality Engineer
 | Lab-04 | 4 | Completed |
 | Lab-05 | 3 | Completed |
 | Lab-06 | 3 | Completed |
+| Lab-07 | 3 | Completed |
+| Lab-08 | 3 | Completed |
+| Lab-09 | 1 | Completed |
+| Lab-10 | 3 | Completed |
+| Lab-11 | 3 | Completed |
+| Lab-12 | 3 | Completed |
 
 ## Repository Organization
 Each lab has its own folder containing individual task folders and an Output folder:
